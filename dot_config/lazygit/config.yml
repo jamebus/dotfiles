@@ -1,5 +1,6 @@
 git:
-  skipHookPrefix: --wip--
+  skipHookPrefixes:
+    - --wip--
   autoForwardBranches: none
   diffRenderers:
     - command: delta --paging=never --line-numbers --hyperlinks --hyperlinks-file-link-format="lazygit-edit://{path}:{line}"
